@@ -12,79 +12,70 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Yunda =====
-[1]Yunda       |04:48:36 | 03-12-2026| login OK @yundaanggilia | score=3910 rank=1668
-[1]Yunda       |04:48:36 | 03-12-2026| serverTime=2026-12-03T04:48:36.000Z local=2026-12-03T04:48:36.096Z
+[1]Yunda       |05:50:06 | 04-12-2026| login OK @yundaanggilia | score=4040 rank=1546
+[1]Yunda       |05:50:06 | 04-12-2026| serverTime=2026-12-04T05:50:06.000Z local=2026-12-04T05:50:06.618Z
 --> [1]Yunda menjalankan: Claim Daily
-[1]Yunda       |04:48:37 | 03-12-2026| daily: OK +10 poin score=3920
---> [1]Yunda menjalankan: Auto All Tasks (12 pending)
-[1]Yunda       |04:48:39 | 03-12-2026| [1/12] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350256894002609
-[1]Yunda       |04:48:39 | 03-12-2026| delay 10s...
-[1]Yunda       |04:48:51 | 03-12-2026| [2/12] ea5cf843 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350427657861358
-[1]Yunda       |04:48:51 | 03-12-2026| delay 10s...
-[1]Yunda       |04:49:02 | 03-12-2026| [3/12] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350501956437693
-[1]Yunda       |04:49:02 | 03-12-2026| delay 10s...
-[1]Yunda       |04:49:14 | 03-12-2026| [4/12] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350240147977938
-[1]Yunda       |04:49:14 | 03-12-2026| delay 10s...
-[1]Yunda       |04:49:26 | 03-12-2026| [5/12] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350469331215809
-[1]Yunda       |04:49:26 | 03-12-2026| delay 10s...
-[1]Yunda       |04:49:37 | 03-12-2026| [6/12] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350559637040230
-[1]Yunda       |04:49:37 | 03-12-2026| delay 10s...
-[1]Yunda       |04:49:49 | 03-12-2026| [7/12] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350638587629762
-[1]Yunda       |04:49:49 | 03-12-2026| delay 10s...
-[1]Yunda       |04:50:01 | 03-12-2026| [8/12] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350686827246480
-[1]Yunda       |04:50:01 | 03-12-2026| delay 10s...
-[1]Yunda       |04:50:12 | 03-12-2026| [9/12] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350484766253521
-[1]Yunda       |04:50:12 | 03-12-2026| delay 10s...
-[1]Yunda       |04:50:24 | 03-12-2026| [10/12] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350562515588425
-[1]Yunda       |04:50:24 | 03-12-2026| delay 10s...
-[1]Yunda       |04:50:35 | 03-12-2026| [11/12] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350775009318191
-[1]Yunda       |04:50:35 | 03-12-2026| delay 10s...
-[1]Yunda       |04:50:47 | 03-12-2026| [12/12] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/yundaanggilia/status/2128350706134198411
-[1]Yunda       |04:50:47 | 03-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Yunda       |04:50:48 | 03-12-2026| [1/1] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128316513841230 | proof=https://x.com/yundaanggilia/status/2128350860651968374
+[1]Yunda       |05:50:08 | 04-12-2026| daily: OK +10 poin score=4050
+--> [1]Yunda menjalankan: Auto All Tasks (8 pending)
+[1]Yunda       |05:50:09 | 04-12-2026| [1/8] b78611b4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/yundaanggilia/status/2128727978144477490
+[1]Yunda       |05:50:09 | 04-12-2026| delay 10s...
+[1]Yunda       |05:50:20 | 04-12-2026| [2/8] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/yundaanggilia/status/2128728116578608346
+[1]Yunda       |05:50:20 | 04-12-2026| delay 10s...
+[1]Yunda       |05:50:31 | 04-12-2026| [3/8] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/yundaanggilia/status/2128728348598464826
+[1]Yunda       |05:50:31 | 04-12-2026| delay 10s...
+[1]Yunda       |05:50:42 | 04-12-2026| [4/8] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/yundaanggilia/status/2128728101512040230
+[1]Yunda       |05:50:42 | 04-12-2026| delay 10s...
+[1]Yunda       |05:50:53 | 04-12-2026| [5/8] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/yundaanggilia/status/2128728451025141678
+[1]Yunda       |05:50:53 | 04-12-2026| delay 10s...
+[1]Yunda       |05:51:05 | 04-12-2026| [6/8] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/yundaanggilia/status/2128728334058991738
+[1]Yunda       |05:51:05 | 04-12-2026| delay 10s...
+[1]Yunda       |05:51:16 | 04-12-2026| [7/8] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/yundaanggilia/status/2128728284497510200
+[1]Yunda       |05:51:16 | 04-12-2026| delay 10s...
+[1]Yunda       |05:51:27 | 04-12-2026| [8/8] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/yundaanggilia/status/2128728562795715900
+[1]Yunda       |05:51:27 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Yunda       |05:51:28 | 04-12-2026| [1/1] b78611b4 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128719191016608 | proof=https://x.com/yundaanggilia/status/2128728542054178380
 --> [1]Yunda menjalankan: Watch Anime
-[1]Yunda       |04:50:49 | 03-12-2026| watch: semua video sudah completed
+[1]Yunda       |05:51:28 | 04-12-2026| watch: semua video sudah completed
 --> [1]Yunda menjalankan: Read Article
-[1]Yunda       |04:50:50 | 03-12-2026| news: 35/37 artikel selesai dibaca
-[1]Yunda       |04:50:50 | 03-12-2026| mint eligibility: {"userId":"2011423628907429888","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@yundaanggilia","status":"submitted","revision":"9feba4b3-51cc-4a47-9ab2-d3051fd3
-[1]Yunda       |04:50:56 | 03-12-2026| news [1/2] oshi-cashtag-on-x-2026-12: OK completed=36
-[1]Yunda       |04:51:05 | 03-12-2026| news [2/2] oshi-cashback-swap-2026-12: OK completed=37
+[1]Yunda       |05:51:29 | 04-12-2026| news: 37/38 artikel selesai dibaca
+[1]Yunda       |05:51:29 | 04-12-2026| mint eligibility: {"userId":"2011423628907429888","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@yundaanggilia","status":"submitted","revision":"9feba4b3-51cc-4a47-9ab2-d3051fd3
+[1]Yunda       |05:51:35 | 04-12-2026| news [1/1] oshi-claim-how-to-2026-12: OK completed=38
 --> [1]Yunda menjalankan: Quiz Anime
 --> [1]Yunda menjalankan: Music Missions (realtime, bisa lama!)
-[1]Yunda       |04:51:08 | 03-12-2026| music: kedua misi sudah tercapai, stop
-[1]Yunda       |04:51:08 | 03-12-2026| mission music-listens-10: sudah diklaim
-[1]Yunda       |04:51:08 | 03-12-2026| mission music-minutes-30: sudah diklaim
-[1]Yunda       |04:51:08 | 03-12-2026| mission anime-completed-3: sudah diklaim
+[1]Yunda       |05:51:38 | 04-12-2026| music: kedua misi sudah tercapai, stop
+[1]Yunda       |05:51:38 | 04-12-2026| mission music-listens-10: sudah diklaim
+[1]Yunda       |05:51:38 | 04-12-2026| mission music-minutes-30: sudah diklaim
+[1]Yunda       |05:51:38 | 04-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Yunda menjalankan: Claim Missions
-[1]Yunda       |04:51:08 | 03-12-2026| mission music-listens-10: sudah diklaim
-[1]Yunda       |04:51:08 | 03-12-2026| mission music-minutes-30: sudah diklaim
-[1]Yunda       |04:51:08 | 03-12-2026| mission anime-completed-3: sudah diklaim
+[1]Yunda       |05:51:38 | 04-12-2026| mission music-listens-10: sudah diklaim
+[1]Yunda       |05:51:38 | 04-12-2026| mission music-minutes-30: sudah diklaim
+[1]Yunda       |05:51:38 | 04-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Yunda menjalankan: Check Eligibility
 
 --- eligibility [1]Yunda ---
-  @yundaanggilia | score=3910 rank=1668
-  tasks    [#########-----------] 9/21
+  @yundaanggilia | score=4040 rank=1546
+  tasks    [############--------] 11/19
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
   quiz     [?]
   watch    [####################] 22/17
   music    [#################---] 11/13
-  artikel  [####################] 37/37
+  artikel  [####################] 38/38
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Yunda menjalankan: Read Manga
-[1]Yunda       |04:51:11 | 03-12-2026| manga: 0/13 chapter belum completed
+[1]Yunda       |05:51:40 | 04-12-2026| manga: 0/13 chapter belum completed
 --> [1]Yunda menjalankan: Get Gift
-[1]Yunda       |04:51:13 | 03-12-2026| gift: 3/12 belum diterima
-[1]Yunda       |04:51:14 | 03-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Yunda       |04:51:16 | 03-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Yunda       |04:51:19 | 03-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Yunda       |05:51:42 | 04-12-2026| gift: 3/12 belum diterima
+[1]Yunda       |05:51:42 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Yunda       |05:51:44 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Yunda       |05:51:47 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Yunda menjalankan: Setup Profile
-[1]Yunda       |04:51:22 | 03-12-2026| profile: bio="https://x.com/yundaanggilia" fav=yuki rewardAt=1791712012
-[1]Yunda       |04:51:22 | 03-12-2026| profile: bonus sudah diklaim, skip
+[1]Yunda       |05:51:49 | 04-12-2026| profile: bio="https://x.com/yundaanggilia" fav=yuki rewardAt=1791712012
+[1]Yunda       |05:51:49 | 04-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Yunda menjalankan: Bind Wallet
-[1]Yunda       |04:51:22 | 03-12-2026| wallet: sudah terikat Cn5Jpwi24w... (solana)
+[1]Yunda       |05:51:50 | 04-12-2026| wallet: sudah terikat Cn5Jpwi24w... (solana)
 
 == RINGKASAN ==
-- Yunda: daily=claimed | tasks OK 13/13 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 2 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Yunda: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 1 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
