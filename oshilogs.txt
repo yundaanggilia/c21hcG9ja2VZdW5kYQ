@@ -12,39 +12,37 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Yunda =====
-[1]Yunda       |10:41:49 | 20-12-2026| login OK @yundaanggilia | score=4760 rank=927
-[1]Yunda       |10:41:49 | 20-12-2026| serverTime=2026-12-20T10:41:49.000Z local=2026-12-20T10:41:49.531Z
+[1]Yunda       |07:00:02 | 21-12-2026| login OK @yundaanggilia | score=4800 rank=861
+[1]Yunda       |07:00:02 | 21-12-2026| serverTime=2026-12-21T07:00:02.000Z local=2026-12-21T07:00:02.874Z
 --> [1]Yunda menjalankan: Claim Daily
-[1]Yunda       |10:41:50 | 20-12-2026| daily: OK +10 poin score=4770
---> [1]Yunda menjalankan: Auto All Tasks (3 pending)
-[1]Yunda       |10:41:52 | 20-12-2026| [1/3] bb017b7b (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"bb017b7b-dbf2-477e-bd96-3de037bc3d49","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213425
-[1]Yunda       |10:41:52 | 20-12-2026| delay 10s...
-[1]Yunda       |10:42:04 | 20-12-2026| [2/3] 563c6b77 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"bb017b7b-dbf2-477e-bd96-3de037bc3d49","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213425 | proof=https://x.com/yundaanggilia/status/2134599608019904937
-[1]Yunda       |10:42:04 | 20-12-2026| delay 10s...
-[1]Yunda       |10:42:15 | 20-12-2026| [3/3] 6a8ea81c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"bb017b7b-dbf2-477e-bd96-3de037bc3d49","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213425 | proof=https://x.com/yundaanggilia/status/2134599652313606288
-[1]Yunda       |10:42:15 | 20-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Yunda       |10:42:16 | 20-12-2026| [1/1] bb017b7b (repost) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"bb017b7b-dbf2-477e-bd96-3de037bc3d49","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:2134250
+[1]Yunda       |07:00:04 | 21-12-2026| daily: OK +10 poin score=4810
+--> [1]Yunda menjalankan: Auto All Tasks (2 pending)
+[1]Yunda       |07:00:05 | 21-12-2026| [1/2] 97b8e7fc (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"97b8e7fc-e480-41c1-bcd3-48c79c651659","task_type":"repost","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"repost:2134649
+[1]Yunda       |07:00:05 | 21-12-2026| delay 10s...
+[1]Yunda       |07:00:17 | 21-12-2026| [2/2] 6369a504 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"97b8e7fc-e480-41c1-bcd3-48c79c651659","task_type":"repost","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"repost:2134649 | proof=https://x.com/yundaanggilia/status/2134906257523761560
+[1]Yunda       |07:00:17 | 21-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Yunda       |07:00:18 | 21-12-2026| [1/1] 97b8e7fc (repost) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"97b8e7fc-e480-41c1-bcd3-48c79c651659","task_type":"repost","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"repost:21346490
 --> [1]Yunda menjalankan: Watch Anime
-[1]Yunda       |10:42:17 | 20-12-2026| watch: semua video sudah completed
+[1]Yunda       |07:00:18 | 21-12-2026| watch: semua video sudah completed
 --> [1]Yunda menjalankan: Read Article
-[1]Yunda       |10:42:17 | 20-12-2026| news: 38/38 artikel selesai dibaca
-[1]Yunda       |10:42:18 | 20-12-2026| mint eligibility: {"userId":"2011423628907429888","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@yundaanggilia","status":"submitted","revision":"9feba4b3-51cc-4a47-9ab2-d3051fd3
-[1]Yunda       |10:42:18 | 20-12-2026| news: semua artikel sudah dibaca
+[1]Yunda       |07:00:19 | 21-12-2026| news: 38/38 artikel selesai dibaca
+[1]Yunda       |07:00:20 | 21-12-2026| mint eligibility: {"userId":"2011423628907429888","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@yundaanggilia","status":"submitted","revision":"9feba4b3-51cc-4a47-9ab2-d3051fd3
+[1]Yunda       |07:00:20 | 21-12-2026| news: semua artikel sudah dibaca
 --> [1]Yunda menjalankan: Quiz Anime
 --> [1]Yunda menjalankan: Music Missions (realtime, bisa lama!)
-[1]Yunda       |10:42:19 | 20-12-2026| music: kedua misi sudah tercapai, stop
-[1]Yunda       |10:42:19 | 20-12-2026| mission music-listens-10: sudah diklaim
-[1]Yunda       |10:42:19 | 20-12-2026| mission music-minutes-30: sudah diklaim
-[1]Yunda       |10:42:19 | 20-12-2026| mission anime-completed-3: sudah diklaim
+[1]Yunda       |07:00:21 | 21-12-2026| music: kedua misi sudah tercapai, stop
+[1]Yunda       |07:00:21 | 21-12-2026| mission music-listens-10: sudah diklaim
+[1]Yunda       |07:00:21 | 21-12-2026| mission music-minutes-30: sudah diklaim
+[1]Yunda       |07:00:21 | 21-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Yunda menjalankan: Claim Missions
-[1]Yunda       |10:42:20 | 20-12-2026| mission music-listens-10: sudah diklaim
-[1]Yunda       |10:42:20 | 20-12-2026| mission music-minutes-30: sudah diklaim
-[1]Yunda       |10:42:20 | 20-12-2026| mission anime-completed-3: sudah diklaim
+[1]Yunda       |07:00:22 | 21-12-2026| mission music-listens-10: sudah diklaim
+[1]Yunda       |07:00:22 | 21-12-2026| mission music-minutes-30: sudah diklaim
+[1]Yunda       |07:00:22 | 21-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Yunda menjalankan: Check Eligibility
 
 --- eligibility [1]Yunda ---
-  @yundaanggilia | score=4760 rank=927
-  tasks    [########------------] 2/5
+  @yundaanggilia | score=4800 rank=861
+  tasks    [##########----------] 2/4
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +53,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Yunda menjalankan: Read Manga
-[1]Yunda       |10:42:22 | 20-12-2026| manga: 0/13 chapter belum completed
+[1]Yunda       |07:00:24 | 21-12-2026| manga: 0/13 chapter belum completed
 --> [1]Yunda menjalankan: Get Gift
-[1]Yunda       |10:42:24 | 20-12-2026| gift: 3/12 belum diterima
-[1]Yunda       |10:42:25 | 20-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Yunda       |10:42:27 | 20-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Yunda       |10:42:30 | 20-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Yunda       |07:00:26 | 21-12-2026| gift: 3/12 belum diterima
+[1]Yunda       |07:00:27 | 21-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Yunda       |07:00:29 | 21-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Yunda       |07:00:32 | 21-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Yunda menjalankan: Setup Profile
-[1]Yunda       |10:42:32 | 20-12-2026| profile: bio="https://x.com/yundaanggilia" fav=yuki rewardAt=1791712012
-[1]Yunda       |10:42:32 | 20-12-2026| profile: bonus sudah diklaim, skip
+[1]Yunda       |07:00:34 | 21-12-2026| profile: bio="https://x.com/yundaanggilia" fav=yuki rewardAt=1791712012
+[1]Yunda       |07:00:34 | 21-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Yunda menjalankan: Bind Wallet
-[1]Yunda       |10:42:33 | 20-12-2026| wallet: sudah terikat Cn5Jpwi24w... (solana)
+[1]Yunda       |07:00:35 | 21-12-2026| wallet: sudah terikat Cn5Jpwi24w... (solana)
 
 == RINGKASAN ==
-- Yunda: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Yunda: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
