@@ -12,43 +12,39 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Yunda =====
-[1]Yunda       |07:47:02 | 31-12-2026| login OK @yundaanggilia | score=5230 rank=708
-[1]Yunda       |07:47:02 | 31-12-2026| serverTime=2026-12-31T07:47:02.000Z local=2026-12-31T07:47:02.334Z
+[1]Yunda       |07:57:34 | 01-01-2027| login OK @yundaanggilia | score=5290 rank=678
+[1]Yunda       |07:57:34 | 01-01-2027| serverTime=2027-01-01T07:57:34.000Z local=2027-01-01T07:57:34.726Z
 --> [1]Yunda menjalankan: Claim Daily
-[1]Yunda       |07:47:03 | 31-12-2026| daily: OK +10 poin score=5240
---> [1]Yunda menjalankan: Auto All Tasks (5 pending)
-[1]Yunda       |07:47:05 | 31-12-2026| [1/5] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/yundaanggilia/status/2138542142088036454
-[1]Yunda       |07:47:05 | 31-12-2026| delay 10s...
-[1]Yunda       |07:47:16 | 31-12-2026| [2/5] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/yundaanggilia/status/2138542080969382492
-[1]Yunda       |07:47:16 | 31-12-2026| delay 10s...
-[1]Yunda       |07:47:27 | 31-12-2026| [3/5] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/yundaanggilia/status/2138542124426169296
-[1]Yunda       |07:47:27 | 31-12-2026| delay 10s...
-[1]Yunda       |07:47:39 | 31-12-2026| [4/5] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/yundaanggilia/status/2138542071293396185
-[1]Yunda       |07:47:39 | 31-12-2026| delay 10s...
-[1]Yunda       |07:47:50 | 31-12-2026| [5/5] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/yundaanggilia/status/2138542056625118957
-[1]Yunda       |07:47:50 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Yunda       |07:47:51 | 31-12-2026| [1/1] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138517313716678 | proof=https://x.com/yundaanggilia/status/2138542074668401024
+[1]Yunda       |07:57:35 | 01-01-2027| daily: OK +10 poin score=5300
+--> [1]Yunda menjalankan: Auto All Tasks (3 pending)
+[1]Yunda       |07:57:37 | 01-01-2027| [1/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/yundaanggilia/status/2138907053610637023
+[1]Yunda       |07:57:37 | 01-01-2027| delay 10s...
+[1]Yunda       |07:57:48 | 01-01-2027| [2/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/yundaanggilia/status/2138906924594102261
+[1]Yunda       |07:57:48 | 01-01-2027| delay 10s...
+[1]Yunda       |07:57:59 | 01-01-2027| [3/3] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/yundaanggilia/status/2138907298871855224
+[1]Yunda       |07:57:59 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Yunda       |07:58:01 | 01-01-2027| [1/1] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138833345228488 | proof=https://x.com/yundaanggilia/status/2138907124292311864
 --> [1]Yunda menjalankan: Watch Anime
-[1]Yunda       |07:47:52 | 31-12-2026| watch: semua video sudah completed
+[1]Yunda       |07:58:01 | 01-01-2027| watch: semua video sudah completed
 --> [1]Yunda menjalankan: Read Article
-[1]Yunda       |07:47:52 | 31-12-2026| news: 38/38 artikel selesai dibaca
-[1]Yunda       |07:47:53 | 31-12-2026| mint eligibility: {"userId":"2011423628907429888","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@yundaanggilia","status":"submitted","revision":"9feba4b3-51cc-4a47-9ab2-d3051fd3
-[1]Yunda       |07:47:53 | 31-12-2026| news: semua artikel sudah dibaca
+[1]Yunda       |07:58:01 | 01-01-2027| news: 38/38 artikel selesai dibaca
+[1]Yunda       |07:58:02 | 01-01-2027| mint eligibility: {"userId":"2011423628907429888","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@yundaanggilia","status":"submitted","revision":"9feba4b3-51cc-4a47-9ab2-d3051fd3
+[1]Yunda       |07:58:02 | 01-01-2027| news: semua artikel sudah dibaca
 --> [1]Yunda menjalankan: Quiz Anime
 --> [1]Yunda menjalankan: Music Missions (realtime, bisa lama!)
-[1]Yunda       |07:47:54 | 31-12-2026| music: kedua misi sudah tercapai, stop
-[1]Yunda       |07:47:55 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Yunda       |07:47:55 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Yunda       |07:47:55 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Yunda       |07:58:03 | 01-01-2027| music: kedua misi sudah tercapai, stop
+[1]Yunda       |07:58:03 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Yunda       |07:58:03 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Yunda       |07:58:03 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Yunda menjalankan: Claim Missions
-[1]Yunda       |07:47:55 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Yunda       |07:47:55 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Yunda       |07:47:55 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Yunda       |07:58:03 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Yunda       |07:58:03 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Yunda       |07:58:03 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Yunda menjalankan: Check Eligibility
 
 --- eligibility [1]Yunda ---
-  @yundaanggilia | score=5230 rank=708
-  tasks    [##########----------] 5/10
+  @yundaanggilia | score=5290 rank=678
+  tasks    [###########---------] 4/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Yunda menjalankan: Read Manga
-[1]Yunda       |07:47:57 | 31-12-2026| manga: 0/13 chapter belum completed
+[1]Yunda       |07:58:05 | 01-01-2027| manga: 0/13 chapter belum completed
 --> [1]Yunda menjalankan: Get Gift
-[1]Yunda       |07:47:59 | 31-12-2026| gift: 3/12 belum diterima
-[1]Yunda       |07:48:00 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Yunda       |07:48:02 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Yunda       |07:48:05 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Yunda       |07:58:07 | 01-01-2027| gift: 3/12 belum diterima
+[1]Yunda       |07:58:07 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Yunda       |07:58:10 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Yunda       |07:58:12 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Yunda menjalankan: Setup Profile
-[1]Yunda       |07:48:07 | 31-12-2026| profile: bio="https://x.com/yundaanggilia" fav=yuki rewardAt=1791712012
-[1]Yunda       |07:48:07 | 31-12-2026| profile: bonus sudah diklaim, skip
+[1]Yunda       |07:58:15 | 01-01-2027| profile: bio="https://x.com/yundaanggilia" fav=yuki rewardAt=1791712012
+[1]Yunda       |07:58:15 | 01-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Yunda menjalankan: Bind Wallet
-[1]Yunda       |07:48:08 | 31-12-2026| wallet: sudah terikat Cn5Jpwi24w... (solana)
+[1]Yunda       |07:58:15 | 01-01-2027| wallet: sudah terikat Cn5Jpwi24w... (solana)
 
 == RINGKASAN ==
-- Yunda: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Yunda: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
